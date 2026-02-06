@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe Técnico: Desarrollo Orientado a Servicios</title>
+    <link rel="stylesheet" href="css/saber.css">
+    <script src="js/saber.js"></script>
+    
+    <!-- Botón de Regreso a Unidades - Estilos -->
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- BOTÓN DE REGRESO A UNIDADES - AGREGADO -->
+    <a href="unidades.html" class="back-to-units-btn" title="Regresar al módulo de Unidades">
+        <i class="fas fa-arrow-left"></i>
+    </a>
+    
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-cloud"></i> Desarrollo de Aplicaciones Orientadas a Servicios</h1>
+            <p class="subtitle">Informe Técnico Completo sobre Paradigmas, Arquitecturas y Tecnologías</p>
+            <div class="author-info">
+                <p><i class="fas fa-user-graduate"></i> Alumnos: Yaritza Y. Arroyo D. y Karen A. Ramírez L.</p>
+                <p><i class="fas fa-university"></i> Universidad Tecnológica de Coahuila - DSM 5°C</p>
+                <p><i class="fas fa-calendar"></i> 2026 - Desarrollo Web Orientado a Servicios</p>
+            </div>
+        </header>
+        
+        <div class="content">
+            <!-- Sección 1: Paradigma del desarrollo de aplicaciones orientadas a servicios -->
+            <section class="section" id="section1">
+                <h2><i class="fas fa-sitemap"></i> 1. Paradigma del Desarrollo de Aplicaciones Orientadas a Servicios</h2>
+                
+                <p>El desarrollo orientado a servicios representa un cambio de paradigma en la creación de software, donde las aplicaciones se construyen como un conjunto de servicios independientes que se comunican entre sí para formar sistemas complejos.</p>
+                
+                <div class="card">
+                    <h3>1.1 Servicios en la Nube</h3>
+                    <p>Los servicios en la nube ofrecen recursos informáticos bajo demanda a través de Internet. Se clasifican en tres modelos principales:</p>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <h4>IaaS - Infraestructura como Servicio</h4>
+                            <p>Provee recursos informáticos fundamentales (servidores, almacenamiento, redes) de forma virtualizada.</p>
+                            <ul>
+                                <li><strong>Ejemplos:</strong> Amazon EC2, Google Compute Engine, Azure Virtual Machines</li>
+                                <li><strong>Características:</strong> Escalabilidad, pago por uso, control total sobre la infraestructura</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <h4>PaaS - Plataforma como Servicio</h4>
+                            <p>Ofrece una plataforma completa para desarrollar, ejecutar y gestionar aplicaciones sin la complejidad de la infraestructura.</p>
+                            <ul>
+                                <li><strong>Ejemplos:</strong> Google App Engine, Heroku, Azure App Service</li>
+                                <li><strong>Características:</strong> Desarrollo ágil, despliegue automatizado, gestión de middleware</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h4>SaaS - Software como Servicio</h4>
+                            <p>Proporciona aplicaciones de software completas a través de Internet, accesibles desde cualquier dispositivo.</p>
+                            <ul>
+                                <li><strong>Ejemplos:</strong> Google Workspace, Microsoft 365, Salesforce</li>
+                                <li><strong>Características:</strong> Acceso universal, actualizaciones automáticas, suscripción mensual/anual</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>1.2 Características de las Aplicaciones Orientadas a Servicios</h3>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Desacoplamiento:</strong> Los servicios son independientes y pueden evolucionar sin afectar a otros componentes del sistema.
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Interoperabilidad:</strong> Capacidad de diferentes sistemas y servicios para comunicarse e intercambiar información.
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Reusabilidad:</strong> Los servicios están diseñados para ser utilizados en múltiples contextos y aplicaciones.
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Autonomía:</strong> Cada servicio tiene control sobre la lógica que encapsula y puede operar de forma independiente.
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Descubribilidad:</strong> Los servicios están registrados en directorios que permiten su localización y uso por parte de otras aplicaciones.
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Contrato de Servicio:</strong> Cada servicio define claramente sus interfaces, operaciones y comportamientos esperados.
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Granularidad adecuada:</strong> Los servicios tienen un tamaño óptimo que balancea funcionalidad y rendimiento.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>1.3 Aplicaciones Web Híbridas (Mashup)</h3>
+                    
+                    <h4>Concepto</h4>
+                    <p>Un <strong>Mashup</strong> es una aplicación web híbrida que combina datos, presentación o funcionalidad de dos o más fuentes para crear un nuevo servicio integrado. Estas aplicaciones aprovechan APIs públicas para crear valor agregado.</p>
+                    
+                    <h4>Características Principales</h4>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <h4>Integración de Datos</h4>
+                            <p>Combina información de múltiples fuentes (APIs, bases de datos, feeds) en una única interfaz.</p>
+                            <span class="badge badge-primary">Ejemplo: Google Maps + Restaurantes</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Desarrollo Rápido</h4>
+                            <p>Utiliza componentes existentes, reduciendo tiempo y costo de desarrollo.</p>
+                            <span class="badge badge-success">Reutilización</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Innovación</h4>
+                            <p>Crea nuevos servicios a partir de la combinación creativa de servicios existentes.</p>
+                            <span class="badge badge-warning">Valor Agregado</span>
+                        </div>
+                    </div>
+                    
+                    <h4>Tipos de Mashup</h4>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tipo</th>
+                                <th>Descripción</th>
+                                <th>Ejemplo</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Consumer Mashup</strong></td>
+                                <td>Combina datos de múltiples fuentes públicas para el consumidor final</td>
+                                <td>HousingMaps (Craigslist + Google Maps)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Business Mashup</strong></td>
+                                <td>Integra datos internos y externos para decisiones empresariales</td>
+                                <td>Dashboard de ventas + datos demográficos</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Data Mashup</strong></td>
+                                <td>Agrega y transforma datos de diferentes fuentes en un nuevo conjunto</td>
+                                <td>Informes consolidados de múltiples sistemas</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            
+            <!-- Sección 2: Arquitectura Orientada a Servicios (SOA) -->
+            <section class="section" id="section2">
+                <h2><i class="fas fa-project-diagram"></i> 2. Arquitectura Orientada a Servicios (SOA)</h2>
+                
+                <div class="card">
+                    <h3>2.1 Definición de SOA</h3>
+                    <p><strong>Arquitectura Orientada a Servicios (SOA)</strong> es un estilo arquitectónico que estructura una aplicación como una colección de servicios débilmente acoplados que se comunican a través de interfaces bien definidas. Estos servicios son componentes reutilizables que realizan funciones empresariales específicas.</p>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-cogs"></i>
+                        <div>
+                            <strong>Objetivo Principal:</strong> Crear sistemas flexibles, escalables y mantenibles que puedan evolucionar con las necesidades del negocio.
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-exchange-alt"></i>
+                        <div>
+                            <strong>Comunicación:</strong> Los servicios se comunican mediante mensajes, típicamente sobre protocolos estándar como HTTP, SOAP o REST.
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-puzzle-piece"></i>
+                        <div>
+                            <strong>Independencia:</strong> Cada servicio es independiente y puede ser desarrollado, desplegado y escalado por separado.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>2.2 Principios de Diseño SOA</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <h4>Servicios Estándar</h4>
+                            <p>Los servicios cumplen con estándares de contrato y descripción para garantizar interoperabilidad.</p>
+                            <span class="badge badge-primary">WSDL, XML Schema</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Acoplamiento Débil</h4>
+                            <p>Los servicios minimizan dependencias entre sí, permitiendo cambios independientes.</p>
+                            <span class="badge badge-success">Flexibilidad</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Abstracción</h4>
+                            <p>Los servicios ocultan su lógica interna, exponiendo solo la interfaz necesaria.</p>
+                            <span class="badge badge-warning">Encapsulamiento</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Reusabilidad</h4>
+                            <p>Los servicios están diseñados como componentes reutilizables en diferentes contextos.</p>
+                            <span class="badge badge-primary">Eficiencia</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Autonomía</h4>
+                            <p>Los servicios tienen control sobre la lógica que encapsulan y pueden funcionar independientemente.</p>
+                            <span class="badge badge-secondary">Independencia</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Sin Estado</h4>
+                            <p>Los servicios idealmente no mantienen estado entre invocaciones, delegando esta responsabilidad al consumidor.</p>
+                            <span class="badge badge-success">Escalabilidad</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Descubribilidad</h4>
+                            <p>Los servicios están registrados y pueden ser descubiertos mediante mecanismos estándar.</p>
+                            <span class="badge badge-warning">UDDI, Registry</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Composición</h4>
+                            <p>Los servicios pueden combinarse para crear servicios compuestos y procesos de negocio.</p>
+                            <span class="badge badge-primary">Orquestación</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>2.3 Estándares SOA</h3>
+                    
+                    <div class="comparison">
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-file-code"></i> XML (eXtensible Markup Language)</h4>
+                            <p><strong>Definición:</strong> Lenguaje de marcado extensible que define un conjunto de reglas para codificar documentos en formato legible tanto para humanos como para máquinas.</p>
+                            <p><strong>Rol en SOA:</strong> Formato estándar para intercambio de datos entre servicios.</p>
+                            <p><strong>Características:</strong></p>
+                            <ul>
+                                <li>Auto-descriptivo</li>
+                                <li>Independiente de plataforma</li>
+                                <li>Extensible y flexible</li>
+                                <li>Soporta validación mediante esquemas (XSD)</li>
+                            </ul>
+                            <span class="badge badge-primary">Ejemplo: Datos de facturación</span>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-envelope"></i> SOAP (Simple Object Access Protocol)</h4>
+                            <p><strong>Definición:</strong> Protocolo de comunicación basado en XML para intercambiar información estructurada en implementaciones de servicios web.</p>
+                            <p><strong>Rol en SOA:</strong> Protocolo de mensajería para invocación remota de servicios.</p>
+                            <p><strong>Características:</strong></p>
+                            <ul>
+                                <li>Protocolo independiente de transporte</li>
+                                <li>Soporta WS-* standards (seguridad, transacciones)</li>
+                                <li>Mensajes XML estructurados</li>
+                                <li>Mayor overhead que REST</li>
+                            </ul>
+                            <span class="badge badge-success">Ejemplo: Servicios empresariales</span>
+                        </div>
+                    </div>
+                    
+                    <div class="comparison">
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-file-contract"></i> WSDL (Web Services Description Language)</h4>
+                            <p><strong>Definición:</strong> Lenguaje basado en XML para describir la interfaz de un servicio web.</p>
+                            <p><strong>Rol en SOA:</strong> Documento que especifica cómo comunicarse con un servicio web.</p>
+                            <p><strong>Componentes:</strong></p>
+                            <ul>
+                                <li><strong>Types:</strong> Definiciones de tipos de datos (usando XML Schema)</li>
+                                <li><strong>Message:</strong> Definiciones de mensajes</li>
+                                <li><strong>PortType:</strong> Operaciones que expone el servicio</li>
+                                <li><strong>Binding:</strong> Protocolos y formatos de mensajes</li>
+                                <li><strong>Service:</strong> Direcciones donde está disponible el servicio</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-address-book"></i> UDDI (Universal Description, Discovery and Integration)</h4>
+                            <p><strong>Definición:</strong> Directorio basado en XML para registrar y descubrir servicios web empresariales.</p>
+                            <p><strong>Rol en SOA:</strong> "Páginas amarillas" de servicios web.</p>
+                            <p><strong>Componentes:</strong></p>
+                            <ul>
+                                <li><strong>White Pages:</strong> Información de contacto del proveedor</li>
+                                <li><strong>Yellow Pages:</strong> Clasificación por categorías</li>
+                                <li><strong>Green Pages:</strong> Información técnica para invocar el servicio</li>
+                            </ul>
+                            <p><strong>Uso actual:</strong> Menos común hoy, reemplazado por otros mecanismos de descubrimiento.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card" style="background: #e8f4fc;">
+                        <h4><i class="fas fa-sync-alt"></i> REST (Representational State Transfer)</h4>
+                        <p><strong>Definición:</strong> Estilo arquitectónico para sistemas distribuidos, no un estándar formal pero ampliamente adoptado.</p>
+                        <p><strong>Diferencias clave con SOAP:</strong></p>
+                        
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Aspecto</th>
+                                    <th>REST</th>
+                                    <th>SOAP</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Estilo</strong></td>
+                                    <td>Arquitectónico</td>
+                                    <td>Protocolo</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Formato datos</strong></td>
+                                    <td>JSON, XML, texto plano</td>
+                                    <td>Exclusivamente XML</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Protocolo</strong></td>
+                                    <td>HTTP principalmente</td>
+                                    <td>HTTP, SMTP, TCP, etc.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Performance</strong></td>
+                                    <td>Mayor (menos overhead)</td>
+                                    <td>Menor (más overhead XML)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Estándares</strong></td>
+                                    <td>Pocos, flexibles</td>
+                                    <td>Muchos (WS-*)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Caché</strong></td>
+                                    <td>Soportado nativamente</td>
+                                    <td>No soportado</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        
+                        <h4>Principios REST:</h4>
+                        <div class="grid">
+                            <div class="service-card">
+                                <h5>Cliente-Servidor</h5>
+                                <p>Separación de preocupaciones entre interfaz y almacenamiento de datos.</p>
+                            </div>
+                            <div class="service-card">
+                                <h5>Sin Estado</h5>
+                                <p>Cada petición contiene toda la información necesaria.</p>
+                            </div>
+                            <div class="service-card">
+                                <h5>Caché</h5>
+                                <p>Las respuestas deben indicar si pueden ser cacheadas.</p>
+                            </div>
+                            <div class="service-card">
+                                <h5>Interfaz Uniforme</h5>
+                                <p>URI para recursos, HTTP methods para operaciones.</p>
+                            </div>
+                            <div class="service-card">
+                                <h5>Sistema en Capas</h5>
+                                <p>El cliente no conoce si está conectado al servidor final o a un intermediario.</p>
+                            </div>
+                            <div class="service-card">
+                                <h5>Código bajo demanda (opcional)</h5>
+                                <p>El servidor puede extender funcionalidad del cliente enviando código ejecutable.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Resumen y conclusión -->
+            <section class="section" id="conclusion">
+                <h2><i class="fas fa-chart-line"></i> Resumen y Aplicación Práctica</h2>
+                
+                <div class="card">
+                    <h3>Comparativa: SOA Tradicional vs. Microservicios</h3>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Característica</th>
+                                <th>SOA Tradicional</th>
+                                <th>Microservicios</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Tamaño Servicio</strong></td>
+                                <td>Servicios empresariales grandes</td>
+                                <td>Servicios pequeños y específicos</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Acoplamiento</strong></td>
+                                <td>Acoplamiento moderado</td>
+                                <td>Acoplamiento muy débil</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Comunicación</strong></td>
+                                <td>ESB (Bus de Servicio Empresarial)</td>
+                                <td>API Gateway, mensajería ligera</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Gobernanza</strong></td>
+                                <td>Centralizada, estricta</td>
+                                <td>Descentralizada, flexible</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Base de Datos</strong></td>
+                                <td>Base de datos compartida</td>
+                                <td>Base de datos por servicio</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Despliegue</strong></td>
+                                <td>Monolítico o por módulos</td>
+                                <td>Contenedores independientes</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="card">
+                    <h3>Casos de Aplicación Práctica</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <h4>E-commerce Moderno</h4>
+                            <p><strong>Servicios independientes:</strong> Catálogo, carrito, usuarios, pagos, envíos.</p>
+                            <p><strong>Beneficios:</strong> Escalabilidad selectiva, actualizaciones sin downtime total.</p>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Sistema Bancario</h4>
+                            <p><strong>Servicios:</strong> Autenticación, cuentas, transacciones, reportes.</p>
+                            <p><strong>Beneficios:</strong> Seguridad por capas, cumplimiento normativo, alta disponibilidad.</p>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Plataforma de Streaming</h4>
+                            <p><strong>Servicios:</strong> Contenido, recomendaciones, reproducción, usuarios, facturación.</p>
+                            <p><strong>Beneficios:</strong> Experiencia personalizada, escalabilidad global, análisis en tiempo real.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card" style="background: linear-gradient(135deg, #2c3e50, #3498db); color: white;">
+                    <h3 style="color: white;"><i class="fas fa-lightbulb"></i> Conclusión</h3>
+                    <p>El desarrollo orientado a servicios representa la evolución natural de la arquitectura de software hacia sistemas más flexibles, escalables y mantenibles. La combinación de SOA con estándares como XML, SOAP, WSDL y el enfoque RESTful ha permitido la creación de ecosistemas de servicios interoperables que impulsan la innovación digital actual.</p>
+                    <p>La tendencia actual hacia microservicios y arquitecturas cloud-native no invalida los principios SOA, sino que los lleva a un nivel de granularidad más fino, manteniendo los conceptos fundamentales de servicios desacoplados, reutilizables y autónomos.</p>
+                    <p>Para los desarrolladores modernos, comprender estos conceptos es esencial para construir aplicaciones que puedan evolucionar con las demandas del mercado y aprovechar las capacidades de la computación en la nube.</p>
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p><i class="fas fa-code"></i> Informe Técnico - Desarrollo Web Orientado a Servicios</p>
+            <p>Universidad Tecnológica de Coahuila | 5° Cuatrimestre DSM | 2026</p>
+            <p style="margin-top: 15px; font-size: 0.9rem; opacity: 0.8;">
+                <i class="fas fa-book"></i> Referencias: 
+                SOA Principles of Service Design, REST API Design Rulebook, Cloud Computing Concepts
+            </p>
+        </footer>
+    </div>
+    
+    <button class="print-btn" onclick="window.print()">
+        <i class="fas fa-print"></i> Imprimir Informe
+    </button>
+    
+    <!-- Script para funcionalidad adicional del botón de regreso -->
+    
+</body>
+</html>

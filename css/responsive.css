@@ -1,0 +1,220 @@
+/* Estilos responsive para el portafolio */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .profile-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-container .profile-card:first-child {
+        margin-bottom: 30px;
+    }
+}
+
+/* Tablets pequeñas y móviles grandes */
+@media (max-width: 768px) {
+    .navbar-content {
+        flex-wrap: wrap;
+    }
+    
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        margin-top: 15px;
+        display: none;
+    }
+    
+    .nav-menu.active {
+        display: block;
+    }
+    
+    .nav-menu ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .nav-menu a {
+        padding: 12px 20px;
+        justify-content: center;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .hero-actions .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .features-grid,
+    .structure-cards,
+    .units-container,
+    .competencies-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .profile-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .info-label {
+        min-width: auto;
+        margin-bottom: 5px;
+    }
+    
+    /* Desactivar algunas animaciones en móviles para mejor rendimiento */
+    .particle,
+    .card-3d .card-3d-inner,
+    .feature-card::before,
+    .unit-card::before {
+        animation: none !important;
+        transform: none !important;
+    }
+    
+    /* Optimizar efectos de hover */
+    .tilt-hover:hover {
+        transform: none;
+    }
+    
+    /* Ajustar tamaños de partículas */
+    .particle {
+        display: none;
+    }
+    
+    /* Simplificar animaciones para móviles */
+    .neon-text {
+        animation: none;
+        text-shadow: 0 0 10px var(--primary-color);
+    }
+    
+    /* Mejorar rendimiento en scroll */
+    .hero-content {
+        transform: none !important;
+    }
+    
+    /* Desactivar efectos 3D complejos */
+    .card-3d:hover .card-3d-inner {
+        transform: none;
+    }
+    
+    /* Ajustar animaciones de texto */
+    .typewriter-text {
+        animation: none;
+        border-right: none;
+        white-space: normal;
+    }
+    
+    /* Reducir efectos de elevación */
+    .btn-elevate:hover {
+        transform: translateY(-2px);
+    }
+}
+
+/* Móviles */
+@media (max-width: 576px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero {
+        padding: 70px 0 50px;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .feature-card,
+    .structure-card,
+    .unit-card,
+    .competency-card {
+        padding: 20px;
+    }
+    
+    .unit-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .unit-number {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+    }
+    
+    .unit-title {
+        font-size: 1.2rem;
+    }
+    
+    .competency-header,
+    .competency-content,
+    .competency-footer {
+        padding: 20px;
+    }
+    
+    .profile-card-body {
+        padding: 20px;
+    }
+    
+    .profile-image img {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .interests-list {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Ajustar animaciones para móviles pequeños */
+    .stagger-item {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+    }
+    
+    /* Desactivar efectos complejos */
+    .btn-glow::after,
+    .profile-card::after {
+        display: none;
+    }
+    
+    /* Simplificar transiciones */
+    .feature-card:hover,
+    .unit-card:hover,
+    .competency-card:hover {
+        transform: translateY(-5px);
+    }
+}

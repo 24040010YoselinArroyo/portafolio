@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe Técnico: Tecnologías Web Modernas</title>
+    <link rel="stylesheet" href="css/saber.css">
+    <script src="js/saber.js"></script>
+    
+    <!-- Botón de Regreso a Unidades - Estilos -->
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- BOTÓN DE REGRESO A UNIDADES - AGREGADO -->
+    <a href="unidades.html" class="back-to-units-btn" title="Regresar al módulo de Unidades">
+        <i class="fas fa-arrow-left"></i>
+    </a>
+    
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-globe-americas"></i> Tecnologías Web Modernas: Integración y Servicios</h1>
+            <p class="subtitle">Análisis Técnico de Geolocalización, Redes Sociales, Bases de Datos y Plataformas Digitales</p>
+            <div class="author-info">
+                <p><i class="fas fa-user-graduate"></i> Alumnos: Yaritza Y. Arroyo D. y Karen A. Ramírez L.</p>
+                <p><i class="fas fa-university"></i> Universidad Tecnológica de Coahuila - DSM 5°C</p>
+                <p><i class="fas fa-calendar"></i> 2026 - Desarrollo Web Orientado a Servicios</p>
+            </div>
+        </header>
+        
+        <div class="content">
+            <!-- Sección 1: Geolocalización -->
+            <section class="section" id="section1">
+                <h2><i class="fas fa-map-marker-alt"></i> 1. Geolocalización en Servicios Web</h2>
+                
+                <p>La geolocalización ha revolucionado la forma en que interactuamos con servicios web, permitiendo experiencias personalizadas basadas en la ubicación del usuario.</p>
+                
+                <div class="card">
+                    <h3>1.1 Tecnologías de Geolocalización</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-satellite"></i>
+                            </div>
+                            <h4>GPS (Global Positioning System)</h4>
+                            <p>Sistema de navegación por satélite que proporciona ubicación y información de tiempo en cualquier condición climática.</p>
+                            <ul>
+                                <li><strong>Precisión:</strong> 3-5 metros en condiciones óptimas</li>
+                                <li><strong>Aplicaciones:</strong> Navegación, tracking, servicios de emergencia</li>
+                                <li><strong>Limitaciones:</strong> Consumo de batería, requiere visibilidad satelital</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-wifi"></i>
+                            </div>
+                            <h4>Geolocalización por Wi-Fi</h4>
+                            <p>Determina la ubicación basándose en las direcciones MAC de los puntos de acceso Wi-Fi cercanos.</p>
+                            <ul>
+                                <li><strong>Precisión:</strong> 10-20 metros en áreas urbanas</li>
+                                <li><strong>Aplicaciones:</strong> Interior de edificios, centros comerciales</li>
+                                <li><strong>Ventajas:</strong> Funciona en interiores, bajo consumo energético</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-tower-cell"></i>
+                            </div>
+                            <h4>Triangulación de Celdas</h4>
+                            <p>Calcula la posición mediante la señal de torres de telefonía celular.</p>
+                            <ul>
+                                <li><strong>Precisión:</strong> 100-1000 metros</li>
+                                <li><strong>Aplicaciones:</strong> Servicios de ubicación básicos, zonas rurales</li>
+                                <li><strong>Ventajas:</strong> Amplia cobertura, funciona sin GPS</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>1.2 APIs de Geolocalización Web</h3>
+                    
+                    <div class="comparison">
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-map"></i> Google Maps Platform</h4>
+                            <p><strong>Servicios principales:</strong> Maps JavaScript API, Places API, Geocoding API</p>
+                            <p><strong>Características:</strong></p>
+                            <ul>
+                                <li>Mapas interactivos con personalización completa</li>
+                                <li>Geocodificación y reverse geocoding</li>
+                                <li>Ruteo y direcciones</li>
+                                <li>Street View integrado</li>
+                                <li>Modelo de pago por uso</li>
+                            </ul>
+                            <span class="badge badge-primary">Ejemplo: Uber, Airbnb</span>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-map-marked-alt"></i> Mapbox</h4>
+                            <p><strong>Enfoque:</strong> Plataforma de mapas personalizables para desarrolladores</p>
+                            <p><strong>Características:</strong></p>
+                            <ul>
+                                <li>Diseño de mapas completamente personalizable</li>
+                                <li>SDKs para web y móvil</li>
+                                <li>Análisis de datos geoespaciales</li>
+                                <li>Navegación y optimización de rutas</li>
+                                <li>Código abierto y transparente</li>
+                            </ul>
+                            <span class="badge badge-success">Ejemplo: Snapchat, Pinterest</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h4><i class="fas fa-code"></i> Web Geolocation API (W3C)</h4>
+                        <p>API estándar del navegador para acceder a la ubicación del usuario con su consentimiento.</p>
+                        
+                        <div class="code-example">
+                            <h5>Ejemplo de implementación:</h5>
+                            <pre><code>// Solicitar ubicación del usuario
+if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(
+        function(position) {
+            const lat = position.coords.latitude;
+            const lng = position.coords.longitude;
+            console.log(`Ubicación: ${lat}, ${lng}`);
+        },
+        function(error) {
+            console.error("Error obteniendo ubicación:", error.message);
+        },
+        {
+            enableHighAccuracy: true,
+            timeout: 5000,
+            maximumAge: 0
+        }
+    );
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>1.3 Casos de Uso y Aplicaciones</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <h4>Comercio Electrónico</h4>
+                            <p>Mostrar tiendas cercanas, calcular costos de envío, ofertas locales.</p>
+                            <span class="badge badge-primary">Amazon, Mercado Libre</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Redes Sociales</h4>
+                            <p>Etiquetado de ubicaciones, búsqueda de amigos cercanos, eventos locales.</p>
+                            <span class="badge badge-success">Facebook, Instagram</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Servicios de Transporte</h4>
+                            <p>Tracking en tiempo real, estimación de llegada, ruteo óptimo.</p>
+                            <span class="badge badge-warning">Uber, Didi, Rappi</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Turismo y Viajes</h4>
+                            <p>Guías turísticas, navegación offline, puntos de interés.</p>
+                            <span class="badge badge-primary">Google Maps, Tripadvisor</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Sección 2: Redes Sociales -->
+            <section class="section" id="section2">
+                <h2><i class="fas fa-users"></i> 2. Integración con Redes Sociales</h2>
+                
+                <div class="card">
+                    <h3>2.1 APIs de Redes Sociales</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fab fa-facebook"></i>
+                            </div>
+                            <h4>Facebook Graph API</h4>
+                            <p>API principal para interactuar con la plataforma Facebook.</p>
+                            <ul>
+                                <li><strong>Autenticación:</strong> OAuth 2.0 con Facebook Login</li>
+                                <li><strong>Endpoints:</strong> Usuarios, páginas, posts, comentarios</li>
+                                <li><strong>Limitaciones:</strong> Permisos granulares, revisión de aplicaciones</li>
+                                <li><strong>Uso común:</strong> Login social, compartir contenido, analytics</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fab fa-twitter"></i>
+                            </div>
+                            <h4>Twitter API v2</h4>
+                            <p>API para acceder a datos de Twitter de forma programática.</p>
+                            <ul>
+                                <li><strong>Niveles:</strong> Essential (gratuito), Elevated, Academic Research</li>
+                                <li><strong>Características:</strong> Tweets, usuarios, búsqueda, filtros</li>
+                                <li><strong>Límites de tasa:</strong> Varían según nivel de acceso</li>
+                                <li><strong>Aplicaciones:</strong> Análisis de tendencias, bots, dashboards</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <h4>Instagram Graph API</h4>
+                            <p>API para integración con cuentas de Instagram Business y Creator.</p>
+                            <ul>
+                                <li><strong>Requisitos:</strong> Cuenta de Instagram vinculada a Facebook Page</li>
+                                <li><strong>Funcionalidades:</strong> Publicar, comentarios, insights</li>
+                                <li><strong>Limitaciones:</strong> No disponible para cuentas personales</li>
+                                <li><strong>Uso:</strong> Gestión de contenido, métricas, interacción</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>2.2 Protocolo OAuth 2.0</h3>
+                    
+                    <p>Estándar de autorización que permite a aplicaciones de terceros obtener acceso limitado a cuentas de usuario.</p>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <strong>Flujos de autorización:</strong> Authorization Code, Implicit, Client Credentials, Device Code
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-key"></i>
+                        <div>
+                            <strong>Componentes clave:</strong> Client ID, Client Secret, Access Token, Refresh Token
+                        </div>
+                    </div>
+                    
+                    <div class="characteristic">
+                        <i class="fas fa-exchange-alt"></i>
+                        <div>
+                            <strong>Flujo típico:</strong> Redirección → Consentimiento → Código de autorización → Token de acceso
+                        </div>
+                    </div>
+                    
+                    <h4>Implementación de Login Social:</h4>
+                    <div class="grid">
+                        <div class="service-card">
+                            <h5>Ventajas</h5>
+                            <ul>
+                                <li>Reducción de fricción en registro</li>
+                                <li>Menos contraseñas para recordar</li>
+                                <li>Datos de perfil prellenados</li>
+                                <li>Mayor tasa de conversión</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h5>Consideraciones de Seguridad</h5>
+                            <ul>
+                                <li>Validar tokens en backend</li>
+                                <li>Usar state parameter para prevenir CSRF</li>
+                                <li>Implementar refresh tokens</li>
+                                <li>Logout apropiado de todas las sesiones</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>2.3 Webhooks y Streaming APIs</h3>
+                    
+                    <div class="comparison">
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-bell"></i> Webhooks</h4>
+                            <p><strong>Concepto:</strong> Notificaciones push enviadas por el servidor cuando ocurren eventos específicos.</p>
+                            <p><strong>Implementación:</strong></p>
+                            <ul>
+                                <li>Registrar endpoint público en la configuración de la app</li>
+                                <li>Verificar token de verificación inicial</li>
+                                <li>Procesar payloads de eventos</li>
+                                <li>Responder con 200 OK para confirmar recepción</li>
+                            </ul>
+                            <span class="badge badge-primary">Ejemplo: Notificaciones de nuevos seguidores</span>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-stream"></i> Streaming APIs</h4>
+                            <p><strong>Concepto:</strong> Conexiones persistentes para recibir datos en tiempo real.</p>
+                            <p><strong>Aplicaciones:</strong></p>
+                            <ul>
+                                <li>Monitoreo de menciones en redes sociales</li>
+                                <li>Análisis de tendencias en tiempo real</li>
+                                <li>Sistemas de alerta temprana</li>
+                                <li>Dashboards de monitoreo</li>
+                            </ul>
+                            <span class="badge badge-success">Ejemplo: Twitter Streaming API</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Sección 3: Bases de Datos -->
+            <section class="section" id="section3">
+                <h2><i class="fas fa-database"></i> 3. Bases de Datos para Servicios Web</h2>
+                
+                <div class="card">
+                    <h3>3.1 Bases de Datos NoSQL</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <h4>MongoDB (Documentos)</h4>
+                            <p>Base de datos orientada a documentos usando formato BSON (similar a JSON).</p>
+                            <ul>
+                                <li><strong>Esquema flexible:</strong> Cada documento puede tener estructura diferente</li>
+                                <li><strong>Escalabilidad horizontal:</strong> Sharding automático</li>
+                                <li><strong>Consultas:</strong> Lenguaje rico con soporte para agregaciones</li>
+                                <li><strong>Casos de uso:</strong> Contenido, catálogos, sistemas de gestión</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <h4>Neo4j (Grafos)</h4>
+                            <p>Base de datos de grafos para datos altamente conectados.</p>
+                            <ul>
+                                <li><strong>Modelo:</strong> Nodos, relaciones y propiedades</li>
+                                <li><strong>Consultas:</strong> Lenguaje Cypher para traversar grafos</li>
+                                <li><strong>Rendimiento:</strong> Óptimo para consultas de relaciones complejas</li>
+                                <li><strong>Casos de uso:</strong> Redes sociales, recomendaciones, fraud detection</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-columns"></i>
+                            </div>
+                            <h4>Cassandra (Columnas)</h4>
+                            <p>Base de datos distribuida diseñada para manejar grandes cantidades de datos.</p>
+                            <ul>
+                                <li><strong>Arquitectura:</strong> Masterless, peer-to-peer</li>
+                                <li><strong>Consistencia:</strong> Ajustable (tunable consistency)</li>
+                                <li><strong>Escalabilidad:</strong> Lineal, fácil adición de nodos</li>
+                                <li><strong>Casos de uso:</strong> Time-series, IoT, métricas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>3.2 Bases de Datos Relacionales Modernas</h3>
+                    
+                    <div class="comparison">
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-cloud"></i> Bases de Datos Cloud</h4>
+                            <p><strong>Amazon RDS:</strong> Servicio gestionado para MySQL, PostgreSQL, Oracle, SQL Server</p>
+                            <p><strong>Características:</strong></p>
+                            <ul>
+                                <li>Backups automáticos y snapshots</li>
+                                <li>Escalado vertical y horizontal</li>
+                                <li>Replicas de lectura para mejorar rendimiento</li>
+                                <li>Monitoreo y métricas integradas</li>
+                            </ul>
+                            <span class="badge badge-primary">Ejemplo: Aurora (compatible con MySQL/PostgreSQL)</span>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-bolt"></i> Bases de Datos de Alto Rendimiento</h4>
+                            <p><strong>PostgreSQL con extensiones:</strong></p>
+                            <ul>
+                                <li><strong>TimescaleDB:</strong> Para datos temporales (time-series)</li>
+                                <li><strong>PostGIS:</strong> Para datos geoespaciales</li>
+                                <li><strong>Citus:</strong> Para escalado horizontal</li>
+                                <li><strong>JSONB:</strong> Soporte nativo para documentos JSON</li>
+                            </ul>
+                            <p><strong>Ventajas:</strong> ACID compliance, transacciones complejas, rich data types</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>3.3 Optimización para Servicios Web</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <h4>Caching Estratégico</h4>
+                            <ul>
+                                <li><strong>Redis:</strong> Cache en memoria para datos frecuentes</li>
+                                <li><strong>Memcached:</strong> Cache distribuido simple</li>
+                                <li><strong>CDN:</strong> Para contenido estático y dinámico</li>
+                                <li><strong>Cache de consultas:</strong> Resultados de consultas complejas</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Índices y Particionamiento</h4>
+                            <ul>
+                                <li><strong>Índices compuestos:</strong> Para consultas multi-columna</li>
+                                <li><strong>Índices parciales:</strong> Solo para subset de datos</li>
+                                <li><strong>Particionamiento horizontal:</strong> Sharding por rango o hash</li>
+                                <li><strong>Particionamiento vertical:</strong> Separar columnas por uso</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Replicación y HA</h4>
+                            <ul>
+                                <li><strong>Replicas de lectura:</strong> Distribuir carga de consultas</li>
+                                <li><strong>Replicación síncrona:</strong> Para alta disponibilidad</li>
+                                <li><strong>Failover automático:</strong> Minimizar downtime</li>
+                                <li><strong>Backup continuo:</strong> Point-in-time recovery</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Sección 4: Plataformas Online y Streaming -->
+            <section class="section" id="section4">
+                <h2><i class="fas fa-tv"></i> 4. Plataformas Online y Streaming</h2>
+                
+                <div class="card">
+                    <h3>4.1 Arquitectura de Plataformas de Streaming</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <h4>Procesamiento de Video</h4>
+                            <p>Pipeline completo desde captura hasta reproducción.</p>
+                            <ul>
+                                <li><strong>Ingesta:</strong> RTMP, SRT, WebRTC</li>
+                                <li><strong>Transcoding:</strong> Multi-bitrate, formatos, codecs (H.264, H.265, AV1)</li>
+                                <li><strong>Empaquetamiento:</strong> HLS, DASH, CMAF</li>
+                                <li><strong>CDN:</strong> Distribución global, edge caching</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-broadcast-tower"></i>
+                            </div>
+                            <h4>Streaming en Vivo</h4>
+                            <p>Tecnologías para transmisión en tiempo real.</p>
+                            <ul>
+                                <li><strong>Protocolos:</strong> WebRTC (baja latencia), HLS (alta compatibilidad)</li>
+                                <li><strong>Escalabilidad:</strong> Origin servers, edge computing</li>
+                                <li><strong>Calidad adaptativa:</strong> ABR (Adaptive Bitrate Streaming)</li>
+                                <li><strong>DRM:</strong> Protección de contenido (Widevine, FairPlay)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                            </div>
+                            <h4>Plataformas como Servicio</h4>
+                            <p>Soluciones gestionadas para streaming.</p>
+                            <ul>
+                                <li><strong>AWS Elemental MediaLive:</strong> Procesamiento de video en la nube</li>
+                                <li><strong>Azure Media Services:</strong> Suite completa para streaming</li>
+                                <li><strong>Google Cloud Video Intelligence:</strong> Análisis de video con AI</li>
+                                <li><strong>Vimeo OTT:</strong> Plataforma todo-en-uno para creadores</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>4.2 Tecnologías Clave</h3>
+                    
+                    <div class="comparison">
+                        <div class="comparison-item">
+                            <h4><i class="fab fa-html5"></i> WebRTC (Web Real-Time Communication)</h4>
+                            <p><strong>Aplicaciones:</strong> Video llamadas, streaming en vivo, transferencia P2P</p>
+                            <p><strong>Componentes:</strong></p>
+                            <ul>
+                                <li><strong>getUserMedia:</strong> Acceso a cámara y micrófono</li>
+                                <li><strong>RTCPeerConnection:</strong> Conexión P2P entre navegadores</li>
+                                <li><strong>RTCDataChannel:</strong> Transferencia de datos arbitrarios</li>
+                                <li><strong>STUN/TURN:</strong> Servidores para NAT traversal</li>
+                            </ul>
+                            <span class="badge badge-primary">Ejemplo: Google Meet, Discord</span>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <h4><i class="fas fa-wifi"></i> HLS (HTTP Live Streaming)</h4>
+                            <p><strong>Ventajas:</strong> Compatibilidad universal, funciona sobre HTTP</p>
+                            <p><strong>Flujo de trabajo:</strong></p>
+                            <ol>
+                                <li>Segmentar video en chunks pequeños (.ts)</li>
+                                <li>Crear playlist maestra (.m3u8)</li>
+                                <li>Servir a través de HTTP/HTTPS</li>
+                                <li>Cliente descarga y reproduce segmentos</li>
+                            </ol>
+                            <p><strong>ABR:</strong> Playlists múltiples con diferentes calidades</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>4.3 Plataformas Online (SaaS)</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <h4>CMS Empresariales</h4>
+                            <p><strong>WordPress VIP:</strong> WordPress gestionado para empresas</p>
+                            <p><strong>Contentful:</strong> CMS headless basado en API</p>
+                            <p><strong>Sanity:</strong> Plataforma de contenido estructurado</p>
+                            <p><strong>Strapi:</strong> CMS headless open-source</p>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>E-commerce</h4>
+                            <p><strong>Shopify:</strong> Plataforma completa para tiendas online</p>
+                            <p><strong>Magento Commerce:</strong> Solución empresarial escalable</p>
+                            <p><strong>WooCommerce:</strong> Plugin de e-commerce para WordPress</p>
+                            <p><strong>BigCommerce:</strong> SaaS para retail omnichannel</p>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Plataformas de Aprendizaje</h4>
+                            <p><strong>MoodleCloud:</strong> LMS gestionado en la nube</p>
+                            <p><strong>Thinkific:</strong> Plataforma para crear cursos online</p>
+                            <p><strong>Teachable:</strong> Todo-en-uno para creadores de cursos</p>
+                            <p><strong>Canvas LMS:</strong> Solución institucional</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Resumen y conclusión -->
+            <section class="section" id="conclusion">
+                <h2><i class="fas fa-chart-line"></i> Resumen y Tendencias Futuras</h2>
+                
+                <div class="card">
+                    <h3>Integración de Tecnologías en Aplicaciones Modernas</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <h4>Aplicación de Delivery</h4>
+                            <p><strong>Tecnologías integradas:</strong></p>
+                            <ul>
+                                <li>Geolocalización para tracking en tiempo real</li>
+                                <li>Login social para registro rápido</li>
+                                <li>Base de datos NoSQL para órdenes y menús</li>
+                                <li>Streaming para seguimiento en vivo</li>
+                                <li>Notificaciones push para actualizaciones</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Plataforma de Fitness Online</h4>
+                            <p><strong>Tecnologías integradas:</strong></p>
+                            <ul>
+                                <li>Streaming de video para clases en vivo</li>
+                                <li>APIs de salud para integración con wearables</li>
+                                <li>Base de datos para progreso del usuario</li>
+                                <li>Redes sociales para compartir logros</li>
+                                <li>Geolocalización para encontrar gimnasios</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Marketplace de Servicios</h4>
+                            <p><strong>Tecnologías integradas:</strong></p>
+                            <ul>
+                                <li>Geolocalización para servicios cercanos</li>
+                                <li>Perfiles de redes sociales para verificación</li>
+                                <li>Base de datos para reseñas y ratings</li>
+                                <li>Chat en tiempo real para comunicación</li>
+                                <li>Streaming para demostraciones de servicios</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>Tendencias Futuras</h3>
+                    
+                    <div class="grid">
+                        <div class="service-card">
+                            <h4>Edge Computing</h4>
+                            <p>Procesamiento más cerca del usuario para reducir latencia en aplicaciones de geolocalización y streaming.</p>
+                            <span class="badge badge-primary">5G + Edge</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Web3 y APIs Descentralizadas</h4>
+                            <p>Integración con blockchains para autenticación descentralizada y datos inmutables.</p>
+                            <span class="badge badge-success">Smart Contracts</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>AI/ML Integrado</h4>
+                            <p>APIs de inteligencia artificial para recomendaciones personalizadas, moderación de contenido y análisis predictivo.</p>
+                            <span class="badge badge-warning">GPT, Computer Vision</span>
+                        </div>
+                        
+                        <div class="service-card">
+                            <h4>Serverless Databases</h4>
+                            <p>Bases de datos completamente gestionadas que escalan automáticamente a cero.</p>
+                            <span class="badge badge-primary">FaunaDB, PlanetScale</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card" style="background: linear-gradient(135deg, #2c3e50, #3498db); color: white;">
+                    <h3 style="color: white;"><i class="fas fa-lightbulb"></i> Conclusión</h3>
+                    <p>La integración de tecnologías web modernas como geolocalización, APIs de redes sociales, bases de datos avanzadas y plataformas de streaming ha permitido crear experiencias digitales ricas y personalizadas. Estas tecnologías no funcionan de forma aislada, sino que se complementan para ofrecer soluciones completas que satisfacen las necesidades de usuarios y empresas en la era digital.</p>
+                    <p>El éxito de las aplicaciones web modernas depende de la capacidad de integrar múltiples servicios de manera coherente y eficiente. Los desarrolladores deben comprender no solo cómo funcionan individualmente estas tecnologías, sino también cómo interactúan entre sí para crear sistemas robustos y escalables.</p>
+                    <p>La tendencia hacia la especialización y microservicios continuará, pero siempre basada en estándares abiertos y APIs bien diseñadas que permitan la interoperabilidad entre diferentes sistemas y plataformas.</p>
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p><i class="fas fa-code"></i> Informe Técnico - Tecnologías Web Modernas</p>
+            <p>Universidad Tecnológica de Coahuila | 5° Cuatrimestre DSM | 2026</p>
+            <p style="margin-top: 15px; font-size: 0.9rem; opacity: 0.8;">
+                <i class="fas fa-book"></i> Referencias: 
+                Web APIs Documentation, OAuth 2.0 Specification, Database System Concepts, Streaming Media Architectures
+            </p>
+        </footer>
+    </div>
+    
+    <button class="print-btn" onclick="window.print()">
+        <i class="fas fa-print"></i> Imprimir Informe
+    </button>
+    
+</body>
+</html>
